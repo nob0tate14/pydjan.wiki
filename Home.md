@@ -8,6 +8,8 @@ Eclipse 4.7 and Pleiades Japanese language Plug-in
 sudo apt update  
 sudo apt install openjdk-8-jdk  
 
+* Eclipse and Plug-in install  
+
 * Python3.6 install  
 sudo apt install python3.6  
 
@@ -19,3 +21,7 @@ sudo easy_install3 pip
 
 * django install  
 sudo pip install django  
+
+* Eclipse setup  
+pydev install on Eclipse(url:http://www.pydev.org/updates/)..  
+set python interpreter,, set codestyle use pep8.. 

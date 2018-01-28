@@ -25,3 +25,9 @@ sudo pip install django
 * Eclipse setup  
 pydev install on Eclipse(url:http://www.pydev.org/updates/)..  
 set python interpreter,, set codestyle use pep8.. 
+
+*動かし方
+1.リポジトリを取り寄せる
+2.djangoの開発サーバを起動する（例↓）
+python3 git/pydjan/app/manage.py runserver
+3.http://127.0.0.1:8000/を開く

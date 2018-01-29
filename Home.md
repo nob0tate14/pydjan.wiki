@@ -5,8 +5,12 @@ ubuntu 16.04LTS(Japanese Remix Version)
 Eclipse 4.7 and Pleiades Japanese language Plug-in  
 
 * prologue  
+sudo add-apt-repository ppa:jonathonf/python-3.6  
 sudo apt update  
 sudo apt install openjdk-8-jdk  
+(when apt update was not work)  
+sudo apt remove appstream  
+or sudo rm /etc/apt/apt.conf.d/50appstream
 
 * Eclipse and Plug-in install  
 
